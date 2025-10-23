@@ -1,0 +1,6 @@
+{
+  "books": [
+    { "id": 1, "title": "Përmbledhje e programimit", "author": "A. Hoxha", "year": 2020, "status": "available" },
+    { "id": 2, "title": "Matematika e lartë", "author": "B. Krasniqi", "year": 2019, "status": "borrowed" }
+  ]
+}
